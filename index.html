@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Directory - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <!-- === BOXICONS === -->
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- === HEADER === -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Game<span>Verse</span></a>
+
+            <div class="nav__list" id="nav-list">
+                <ul class="nav__links">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="featured.html" class="nav__link">Featured</a></li>
+                    <li><a href="recommendation.html" class="nav__link">Recommendations</a></li>
+                    <li><a href="view.html" class="nav__link">View</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__buttons">
+                <a href="#" class="main-btn">Login</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- === HERO SECTION === -->
+        <section class="hero">
+            <div class="hero__background"></div>
+            <div class="hero__content container">
+                <h1 class="hero__title">Discover Your Next Favorite Game</h1>
+                <p class="hero__description">Explore thousands of games, from blockbuster AAA titles to hidden indie gems. Your next adventure awaits.</p>
+                <div class="search-bar" id="search-bar">
+                    <i class='bx bx-search'></i>
+                    <input type="text" id="search-input" placeholder="Search for a game...">
+                    <button class="main-btn" id="search-btn">Search</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- === TRENDING GAMES === -->
+        <section class="section container" id="trending">
+            <h2 class="section__title">Trending Now</h2>
+            <div class="game-grid" id="trending-grid">
+                <!-- Game Card Template (will be static here) -->
+                <div class="game-card" data-game-id="1">
+                    <img src="assets/images/trending1.jpg" alt="Cyber Nexus" class="game-card__img" onerror="this.onerror=null;this.src='assets/images/placeholder.png';">
+                    <div class="game-card__info">
+                        <h3 class="game-card__title">Cyber Nexus</h3>
+                        <p class="game-card__genre">RPG, Sci-Fi</p>
+                        <div class="game-card__rating">
+                            <i class='bx bxs-star'></i> 95%
+                        </div>
+                        <div style="margin-top:0.75rem;display:flex;gap:0.5rem;">
+                            <button class="main-btn view-more-btn" data-target="view.html">View More</button>
+                            <button class="main-btn play-now-btn" data-game="Cyber Nexus">Play Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card" data-game-id="2">
+                    <img src="assets/images/trending2.jpg" alt="Starfall" class="game-card__img" onerror="this.onerror=null;this.src='assets/images/placeholder.png';">
+                    <div class="game-card__info">
+                        <h3 class="game-card__title">Starfall</h3>
+                        <p class="game-card__genre">Action, Adventure</p>
+                        <div class="game-card__rating">
+                            <i class='bx bxs-star'></i> 92%
+                        </div>
+                        <div style="margin-top:0.75rem;display:flex;gap:0.5rem;">
+                            <button class="main-btn view-more-btn" data-target="view.html">View More</button>
+                            <button class="main-btn play-now-btn" data-game="Starfall">Play Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card" data-game-id="3">
+                    <img src="assets/images/trending3.jpg" alt="Void Racer" class="game-card__img" onerror="this.onerror=null;this.src='assets/images/placeholder.png';">
+                    <div class="game-card__info">
+                        <h3 class="game-card__title">Void Racer</h3>
+                        <p class="game-card__genre">Racing, Sci-Fi</p>
+                        <div class="game-card__rating">
+                            <i class='bx bxs-star'></i> 88%
+                        </div>
+                        <div style="margin-top:0.75rem;display:flex;gap:0.5rem;">
+                            <button class="main-btn view-more-btn" data-target="view.html">View More</button>
+                            <button class="main-btn play-now-btn" data-game="Void Racer">Play Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card" data-game-id="4">
+                    <img src="assets/images/trending4.jpg" alt="Lost Kingdom" class="game-card__img" onerror="this.onerror=null;this.src='assets/images/placeholder.png';">
+                    <div class="game-card__info">
+                        <h3 class="game-card__title">Lost Kingdom</h3>
+                        <p class="game-card__genre">Strategy, Fantasy</p>
+                        <div class="game-card__rating">
+                            <i class='bx bxs-star'></i> 85%
+                        </div>
+                        <div style="margin-top:0.75rem;display:flex;gap:0.5rem;">
+                            <button class="main-btn view-more-btn" data-target="view.html">View More</button>
+                            <button class="main-btn play-now-btn" data-game="Lost Kingdom">Play Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CATEGORIES === -->
+        <section class="section container" id="categories">
+            <h2 class="section__title">Browse by Genre</h2>
+            <div class="category-grid">
+                <button class="category-card category-btn" data-category="Action"><span>Action</span></button>
+                <button class="category-card category-btn" data-category="RPG"><span>RPG</span></button>
+                <button class="category-card category-btn" data-category="Strategy"><span>Strategy</span></button>
+                <button class="category-card category-btn" data-category="Adventure"><span>Adventure</span></button>
+                <button class="category-card category-btn" data-category="Racing"><span>Racing</span></button>
+                <button class="category-card category-btn" data-category="Sports"><span>Sports</span></button>
+            </div>
+        </section>
+
+        <!-- === CALL TO ACTION === -->
+        <section class="cta">
+            <div class="cta__content container">
+                <h2 class="cta__title">Join the Community</h2>
+                <p class="cta__description">Sign up to create your profile, review games, and connect with other players.</p>
+                <a href="#" class="main-btn">Get Started</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div>
+                <h3 class="footer__title">Game<span>Verse</span></h3>
+                <p>Your ultimate game directory.</p>
+            </div>
+            <div>
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">About Us</a></li>
+                    <li><a href="#" class="footer__link">Contact</a></li>
+                    <li><a href="#" class="footer__link">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer__title">Follow Us</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class='bx bxl-facebook-square'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-twitter'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer__copy">&#169; 2024 GameVerse. All rights reserved.</p>
+    </footer>
+
+    <!-- === MAIN JS === -->
+    <script src="js/main.js"></script>
+</body>
+</html>

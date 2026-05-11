@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>View - GameHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/recommendation.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/view.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-gradient"></div>
+            <nav class="sidebar-nav">
+                <button class="nav-icon" title="Home" aria-label="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </button>
+                <button class="nav-icon" title="Games" aria-label="Games">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 11c-2.21 0-4 1.79-4 4v1c0 2.21 1.79 4 4 4 1.38 0 2.63-.71 3.34-1.84L11 17h2l.66 1.16C14.37 19.29 15.62 20 17 20c2.21 0 4-1.79 4-4v-1c0-2.21-1.79-4-4-4H7z"/></svg>
+                </button>
+                <button class="nav-icon" title="File" aria-label="File">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h7l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"></path><path d="M13 2v6h6"></path></svg>
+                </button>
+                <button class="nav-icon" title="Settings" aria-label="Settings">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.14 12.94a7.43 7.43 0 0 0 .05-.94 7.43 7.43 0 0 0-.05-.94l2.11-1.65a1 1 0 0 0 .21-1.32l-2-3.46a1 1 0 0 0-1.28-.4l-2.49 1a7.28 7.28 0 0 0-1.63-.94l-.38-2.65A1 1 0 0 0 13.24 2h-2.48a1 1 0 0 0-1 .84l-.38 2.65a7.28 7.28 0 0 0-1.63.94l-2.49-1a1 1 0 0 0-1.28.4l-2 3.46a1 1 0 0 0 .21 1.32l2.11 1.65a7.43 7.43 0 0 0-.05.94c0 .32.02.63.05.94L2.34 14.59a1 1 0 0 0-.21 1.32l2 3.46a1 1 0 0 0 1.28.4l2.49-1c.5.37 1.04.68 1.63.94l.38 2.65a1 1 0 0 0 1 .84h2.48a1 1 0 0 0 1-.84l.38-2.65c.59-.26 1.13-.57 1.63-.94l2.49 1a1 1 0 0 0 1.28-.4l2-3.46a1 1 0 0 0-.21-1.32z"/></svg>
+                </button>
+            </nav>
+        </aside>
+
+        <div class="main-content">
+            <header class="header">
+                <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+                <div class="header-spacer"></div>
+                <div class="user-profile"><span class="username">Username</span><div class="avatar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg></div></div>
+            </header>
+
+            <div class="content-area">
+                <h1 class="page-title" id="game-title">Game</h1>
+                        <div class="view-grid" style="margin-top:18px;">
+                            <div class="view-cover">
+                                <img id="game-cover" src="assets/images/placeholder.png" alt="cover" class="card-image" onerror="this.onerror=null;this.src='assets/images/placeholder.png'">
+                            </div>
+
+                            <div class="view-details-panel">
+                                <div class="view-badges" id="game-badges"></div>
+                                <p class="view-subtitle" id="game-genre">Genre</p>
+                                <p class="view-desc" id="game-desc">Loading game details...</p>
+                                <div class="view-meta-grid">
+                                    <div class="meta-card"><span>Platform</span><strong id="game-platform">—</strong></div>
+                                    <div class="meta-card"><span>Rating</span><strong id="game-rating">—</strong></div>
+                                    <div class="meta-card"><span>Release</span><strong id="game-release">—</strong></div>
+                                    <div class="meta-card"><span>Developer</span><strong id="game-dev">—</strong></div>
+                                </div>
+
+                                <div class="view-actions">
+                                    <div class="view-actions-row">
+                                        <button id="play-btn" class="featured-btn">Play</button>
+                                        <button id="wishlist-btn" class="featured-btn secondary">Wishlist</button>
+                                    </div>
+                                    <a href="home.html" class="featured-btn secondary view-back-btn">Back</a>
+                                </div>
+                            </div>
+                        </div>
+            </div>
+
+            <footer class="site-footer" role="contentinfo" aria-label="Site footer">
+                <div class="site-footer__inner">
+                    <div class="site-footer__col">
+                        <div class="site-footer__brand"><div class="logo-icon">🎮</div><div><div class="brand-name">GameHub</div><div class="brand-tag">Curated picks for passionate players</div></div></div>
+                    </div>
+                    <div class="site-footer__col"><h4 class="site-footer__title">Navigate</h4><ul class="site-footer__links"><li><a href="home.html">Home</a></li><li><a href="featured.html">Featured</a></li><li><a href="recommendation.html">Recommendations</a></li></ul></div>
+                    <div class="site-footer__col"><h4 class="site-footer__title">Support</h4><ul class="site-footer__links"><li><a href="#">Help Center</a></li><li><a href="#">Contact</a></li></ul></div>
+                    <div class="site-footer__col"><h4 class="site-footer__title">Follow</h4><div class="site-footer__social"><a class="social-link" href="#" aria-label="X (Twitter)">𝕏</a><a class="social-link" href="#" aria-label="Discord">💬</a><a class="social-link" href="#" aria-label="YouTube">▶</a></div></div>
+                </div>
+                <div class="site-footer__bottom"><div class="site-footer__legal">&copy; 2026 GameHub. All rights reserved.</div><div class="site-footer__meta">Built for gamers • <a href="#">Status</a></div></div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // Read ?game and optional action from URL and render
+        function getQuery(name) {
+            const params = new URLSearchParams(window.location.search);
+            return params.get(name) || '';
+        }
+
+        const game = getQuery('game');
+        const action = getQuery('action');
+
+        const titleEl = document.getElementById('game-title');
+        const descEl = document.getElementById('game-desc');
+        const coverEl = document.getElementById('game-cover');
+        const playBtn = document.getElementById('play-btn');
+        const wishlistBtn = document.getElementById('wishlist-btn');
+        const genreEl = document.getElementById('game-genre');
+        const platformEl = document.getElementById('game-platform');
+        const ratingEl = document.getElementById('game-rating');
+        const releaseEl = document.getElementById('game-release');
+        const devEl = document.getElementById('game-dev');
+        const badgesEl = document.getElementById('game-badges');
+
+        const games = {
+            "Baldur's Gate 3": {
+                title: "Baldur's Gate 3",
+                image: 'image/baldursgate.avif',
+                desc: 'A narrative RPG filled with deep decision-making, tactical combat, and unforgettable characters. Experience an epic fantasy adventure where every choice shapes your story.',
+                genre: 'RPG',
+                platform: 'PC',
+                rating: '98%',
+                release: '2023',
+                developer: 'Larian Studios',
+                badges: ['Choice-driven', 'Party-based', 'Fantasy']
+            },
+            'Hades II': {
+                title: 'Hades II',
+                image: 'image/hades.jpg',
+                desc: 'A thrilling roguelike sequel with fast-paced action, stunning art, and deep narrative progression. Fight through mythic enemies and evolve your build each run.',
+                genre: 'Action',
+                platform: 'PC',
+                rating: '96%',
+                release: '2025',
+                developer: 'Supergiant Games',
+                badges: ['Roguelike', 'Replayable', 'Action']
+            },
+            'Forza Horizon 5': {
+                title: 'Forza Horizon 5',
+                image: 'image/fordahorizon.jpg',
+                desc: 'A visually spectacular open-world racer delivering thrilling events, expansive environments, and seamless exploration across Mexico.',
+                genre: 'Racing',
+                platform: 'Console, PC',
+                rating: '95%',
+                release: '2021',
+                developer: 'Playground Games',
+                badges: ['Open World', 'Racing', 'Spectacle']
+            },
+            'Elden Ring': {
+                title: 'Elden Ring',
+                image: 'image/eldenring.png',
+                desc: 'A vast and haunting action RPG from FromSoftware, blending deep combat, exploration, and an unforgiving open world to discover.',
+                genre: 'Action/RPG',
+                platform: 'PC, Console',
+                rating: '92%',
+                release: '2022',
+                developer: 'FromSoftware',
+                badges: ['Open World', 'Challenging', 'Atmospheric']
+            }
+        };
+
+        function renderGame(name) {
+            const decoded = name ? decodeURIComponent(name) : '';
+            const gameData = games[decoded];
+            if (!gameData) {
+                titleEl.textContent = decoded || 'Unknown Game';
+                descEl.textContent = 'No details are available for this title yet.';
+                genreEl.textContent = 'Genre: —';
+                platformEl.textContent = '—';
+                ratingEl.textContent = '—';
+                releaseEl.textContent = '—';
+                devEl.textContent = '—';
+                badgesEl.innerHTML = '';
+                coverEl.src = 'assets/images/placeholder.png';
+                return;
+            }
+            titleEl.textContent = gameData.title;
+            descEl.textContent = gameData.desc;
+            genreEl.textContent = gameData.genre;
+            platformEl.textContent = gameData.platform;
+            ratingEl.textContent = gameData.rating;
+            releaseEl.textContent = gameData.release;
+            devEl.textContent = gameData.developer;
+            coverEl.src = gameData.image;
+            coverEl.alt = gameData.title;
+            badgesEl.innerHTML = gameData.badges.map(b => `<span class="badge-pill">${b}</span>`).join('');
+        }
+
+        renderGame(game);
+
+        if (action === 'play') {
+            playBtn.textContent = 'Launching...';
+            setTimeout(() => {
+                playBtn.textContent = 'Play';
+                alert('Simulated launch for ' + (game ? decodeURIComponent(game) : 'this game'));
+            }, 800);
+        }
+
+        playBtn.addEventListener('click', () => {
+            alert('Play action for ' + (game ? decodeURIComponent(game) : 'this game'));
+        });
+
+        wishlistBtn.addEventListener('click', () => {
+            alert((game ? decodeURIComponent(game) : 'This game') + ' added to your wishlist.');
+        });
+        // Make sidebar nav icons functional: Home and Games
+        document.querySelectorAll('.nav-icon').forEach((btn, i) => {
+            btn.addEventListener('click', () => {
+                if (i === 0) window.location.href = 'home.html';
+                if (i === 1) window.location.href = 'featured.html';
+            });
+        });
+    </script>
+</body>
+</html>

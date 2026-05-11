@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Directory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="nav-icons">
+            <div class="nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-cog"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="user-profile">
+                <span>Username</span>
+                <div class="avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <h1 class="page-title">Game Directory</h1>
+            <div class="directory-stats">
+                <span>Total Games: <b>1,248</b></span>
+                <span>Active Players: <b>45.2k</b></span>
+                <span>Categories: <b>24</b></span>
+            </div>
+
+            <div class="directory-controls">
+                <!-- Search -->
+                <div class="search-section" style="flex: 1; max-width: 600px;">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search for Game">
+                    </div>
+                    <button class="search-btn">SEARCH</button>
+                </div>
+
+                <div class="sort-dropdown">
+                    <span>Sort by:</span>
+                    <select>
+                        <option>Most Popular</option>
+                        <option>Newest</option>
+                        <option>Top Rated</option>
+                        <option>A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-container">
+                <div class="filter-group">
+                    <div class="filter-header">
+                        <span>All Genre:</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-options">
+                        <div class="filter-option">Action RPG</div>
+                        <div class="filter-option">Adventure</div>
+                        <div class="filter-option">Strategy</div>
+                        <div class="filter-option">Indie Puzzle</div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <div class="filter-header">
+                        <span>Platform:</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="filter-options">
+                        <div class="filter-option">Pc</div>
+                        <div class="filter-option">Console</div>
+                        <div class="filter-option">Browser</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Grid -->
+            <div class="game-grid">
+                <!-- Game Card 1 -->
+                <div class="game-card">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&auto=format&fit=crop&q=60" alt="Cyberpunk" class="game-img">
+                    <div class="game-info">
+                        <div class="game-header">
+                            <h3 class="game-title">Game Title</h3>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </div>
+                        </div>
+                        <p class="game-desc">Game description...</p>
+                        <div class="game-meta">
+                            <span class="game-platforms">PC, Console</span>
+                            <span class="game-tag">Action/RPG</span>
+                        </div>
+                        <a href="details.html" style="text-decoration: none;"><button class="view-btn">View Details <i class="fas fa-arrow-right"></i></button></a>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&auto=format&fit=crop&q=60" alt="Gaming" class="game-img">
+                    <div class="game-info">
+                        <div class="game-header">
+                            <h3 class="game-title">Game Title</h3>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </div>
+                        </div>
+                        <p class="game-desc">Game description...</p>
+                        <div class="game-meta">
+                            <span class="game-platforms">PC, Console</span>
+                            <span class="game-tag">Action/RPG</span>
+                        </div>
+                        <a href="details.html" style="text-decoration: none;"><button class="view-btn">View Details <i class="fas fa-arrow-right"></i></button></a>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card">
+                    <img src="https://images.unsplash.com/photo-1614027164847-1b2809eb7b9c?w=400&auto=format&fit=crop&q=60" alt="Cyberpunk" class="game-img">
+                    <div class="game-info">
+                        <div class="game-header">
+                            <h3 class="game-title">Game Title</h3>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </div>
+                        </div>
+                        <p class="game-desc">Game description...</p>
+                        <div class="game-meta">
+                            <span class="game-platforms">PC, Console</span>
+                            <span class="game-tag">Action/RPG</span>
+                        </div>
+                        <a href="details.html" style="text-decoration: none;"><button class="view-btn">View Details <i class="fas fa-arrow-right"></i></button></a>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="game-card">
+                    <img src="https://images.unsplash.com/photo-1550745679-5652175bee48?w=400&auto=format&fit=crop&q=60" alt="Cyberpunk" class="game-img">
+                    <div class="game-info">
+                        <div class="game-header">
+                            <h3 class="game-title">Game Title</h3>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </div>
+                        </div>
+                        <p class="game-desc">Game description...</p>
+                        <div class="game-meta">
+                            <span class="game-platforms">PC, Console</span>
+                            <span class="game-tag">Action/RPG</span>
+                        </div>
+                        <a href="details.html" style="text-decoration: none;"><button class="view-btn">View Details <i class="fas fa-arrow-right"></i></button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.filter-group').forEach(group => {
+            const header = group.querySelector('.filter-header');
+            header.addEventListener('click', () => {
+                group.classList.toggle('active');
+                document.querySelectorAll('.filter-group').forEach(otherGroup => {
+                    if (otherGroup !== group) {
+                        otherGroup.classList.remove('active');
+                    }
+                });
+            });
+
+            group.querySelectorAll('.filter-option').forEach(option => {
+                option.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const selectedText = option.textContent;
+                    group.classList.remove('active');
+                    console.log(`Selected: ${selectedText}`);
+                });
+            });
+        });
+
+        window.addEventListener('click', (e) => {
+            if (!e.target.closest('.filter-group')) {
+                document.querySelectorAll('.filter-group').forEach(group => {
+                    group.classList.remove('active');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

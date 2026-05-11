@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Details - Game Directory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/details.css">
+</head>
+<body>
+
+    <!-- Sidebar (Consistent) -->
+    <div class="sidebar">
+        <div class="nav-icons">
+            <div class="nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="nav-icon">
+                <i class="fas fa-cog"></i>
+            </div>
+        </div>
+    </div>
+
+        <script>
+            // Small games map to render details dynamically
+            const games = {
+                "Baldur's Gate 3": {
+                    title: "Baldur's Gate 3",
+                    image: 'image/baldursgate.avif',
+                    badges: ['RPG','Choice-driven'],
+                    rating: '98%',
+                    players: '1.2M',
+                    difficulty: 'Hard',
+                    desc: 'A narrative RPG with deep choice-driven gameplay and party-based exploration.',
+                    developer: 'Larian Studios',
+                    release: '2023',
+                    platforms: 'PC'
+                },
+                'Hades II': {
+                    title: 'Hades II',
+                    image: 'image/hades.jpg',
+                    badges: ['Roguelike','Action'],
+                    rating: '96%',
+                    players: '420K',
+                    difficulty: 'Medium',
+                    desc: 'Fast-paced roguelike action with deep progression and replayability.',
+                    developer: 'Supergiant Games',
+                    release: '2025',
+                    platforms: 'PC'
+                },
+                'Forza Horizon 5': {
+                    title: 'Forza Horizon 5',
+                    image: 'image/fordahorizon.jpg',
+                    badges: ['Racing','Open World'],
+                    rating: '95%',
+                    players: '2.6M',
+                    difficulty: 'Easy',
+                    desc: 'Open-world racing and spectacle across varied environments.',
+                    developer: 'Playground Games',
+                    release: '2021',
+                    platforms: 'Console, PC'
+                },
+                'Elden Ring': {
+                    title: 'Elden Ring',
+                    image: 'image/eldenring.png',
+                    badges: ['Action RPG','Open World'],
+                    rating: '92%',
+                    players: '3.1M',
+                    difficulty: 'Hard',
+                    desc: 'A vast action-RPG of mystery and challenge from FromSoftware.',
+                    developer: 'FromSoftware',
+                    release: '2022',
+                    platforms: 'PC, Console'
+                }
+            };
+
+            function qs(name){
+                const p = new URLSearchParams(window.location.search);
+                return p.get(name);
+            }
+
+            function renderDetails(name){
+                const g = games[name];
+                if(!g){
+                    document.querySelector('.game-title').textContent = name || 'Unknown Game';
+                    document.querySelector('.description-text').textContent = 'Details not available.';
+                    return;
+                }
+                document.getElementById('game-cover').src = g.image;
+                document.getElementById('game-cover').alt = g.title;
+                document.getElementById('game-title').textContent = g.title;
+                // badges
+                const badgesWrap = document.getElementById('game-badges');
+                badgesWrap.innerHTML = '';
+                g.badges.forEach(b => {
+                    const s = document.createElement('span');
+                    s.className = 'badge'; s.textContent = b; badgesWrap.appendChild(s);
+                });
+                // stats
+                const statsWrap = document.getElementById('game-stats');
+                statsWrap.innerHTML = `
+                    <div class="stat-item"><span class="stat-label">Rating</span><span class="stat-value"><i class="fas fa-star"></i> ${g.rating}</span></div>
+                    <div class="stat-item"><span class="stat-label">Players</span><span class="stat-value">${g.players}</span></div>
+                    <div class="stat-item"><span class="stat-label">Difficulty</span><span class="stat-value">${g.difficulty}</span></div>
+                `;
+                // description + sidebar info
+                document.querySelector('.description-text').textContent = g.desc;
+                document.querySelector('.info-value').textContent = g.developer;
+                // update other sidebar info items
+                document.querySelectorAll('.info-group')[1].querySelector('.info-value').textContent = g.release;
+                document.querySelectorAll('.info-group')[2].querySelector('.info-value').textContent = g.platforms;
+                document.querySelectorAll('.info-group')[3].querySelector('.info-value').textContent = 'Varies';
+            }
+
+            const gameParam = qs('game');
+            renderDetails(gameParam);
+
+            // Wire action buttons
+            document.getElementById('play-now').addEventListener('click', ()=>{
+                alert('Play/Launch placeholder - integrate with store or launcher.');
+            });
+            document.getElementById('add-lib').addEventListener('click', ()=>{
+                alert('Added to library (placeholder).');
+            });
+        </script>
+    <div class="main-container">
+        <!-- Header -->
+        <div class="header">
+            <a href="home.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Directory
+            </a>
+            <div class="user-profile">
+                <span style="color: white; font-size: 14px; margin-right: 10px;">Username</span>
+                <div style="width: 32px; height: 32px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #333;">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="detail-content">
+            <!-- Hero Section -->
+            <div class="game-hero">
+                <img id="game-cover" src="image/baldursgate.avif" alt="Game Cover" class="game-cover">
+                <div class="game-primary-info">
+                    <h1 id="game-title" class="game-title">Game Title</h1>
+                    <div id="game-badges" class="game-badges">
+                        <!-- badges inserted here -->
+                    </div>
+                    
+                    <div id="game-stats" class="game-stats">
+                        <!-- stats inserted here -->
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="play-now" class="btn-play">Play Now</button>
+                        <button id="add-lib" style="padding: 15px 30px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; color: white; font-weight: 600; cursor: pointer;">Add to Library</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary Info -->
+            <div class="game-secondary-info">
+                <div class="main-info">
+                    <h2 class="section-header">About the Game</h2>
+                    <p class="description-text">
+                        Step into the shoes of V, a mercenary outlaw going after a one-of-a-kind implant that is the key to immortality. You can customize your character's cyberware, skillset and playstyle, and explore a vast city where the choices you make shape the story and the world around you.
+                        <br><br>
+                        Night City is an American megacity in the Free State of Northern California, controlled by corporations and unassailed by the laws of both country and state. It sees conflict from rampant gang wars and its ruling entities contending for dominance.
+                    </p>
+
+                    <div class="gallery">
+                        <h2 class="section-header">Media Gallery</h2>
+                        <div class="gallery-grid">
+                            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&auto=format&fit=crop&q=60" class="gallery-img">
+                            <img src="https://images.unsplash.com/photo-1614027164847-1b2809eb7b9c?w=400&auto=format&fit=crop&q=60" class="gallery-img">
+                            <img src="https://images.unsplash.com/photo-1550745679-5652175bee48?w=400&auto=format&fit=crop&q=60" class="gallery-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-info">
+                    <div class="info-group">
+                        <span class="info-label">Developer</span>
+                        <span class="info-value">CD Projekt Red</span>
+                    </div>
+                    <div class="info-group">
+                        <span class="info-label">Release Date</span>
+                        <span class="info-value">Dec 10, 2020</span>
+                    </div>
+                    <div class="info-group">
+                        <span class="info-label">Platforms</span>
+                        <span class="info-value">PC, PS5, Xbox Series X/S</span>
+                    </div>
+                    <div class="info-group">
+                        <span class="info-label">Storage</span>
+                        <span class="info-value">70 GB Available</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Recommendations - Premium Gaming Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/recommendation.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- SIDEBAR NAVIGATION -->
+        <aside class="sidebar">
+            <div class="sidebar-gradient"></div>
+            
+           
+
+            <!-- Navigation Icons -->
+            <nav class="sidebar-nav">
+                <button class="nav-icon" title="Home" aria-label="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                </button>
+                <button class="nav-icon" title="Games" aria-label="Games">
+    <!-- solid gamepad icon -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+
+        <!-- controller body -->
+        <path d="M7 11c-2.21 0-4 1.79-4 4v1
+                 c0 2.21 1.79 4 4 4
+                 1.38 0 2.63-.71 3.34-1.84L11 17h2l.66 1.16
+                 C14.37 19.29 15.62 20 17 20
+                 c2.21 0 4-1.79 4-4v-1
+                 c0-2.21-1.79-4-4-4H7z"/>
+
+        <!-- left d-pad -->
+        <rect x="6.5" y="12" width="3" height="1" rx=".5"/>
+        <rect x="7.5" y="11" width="1" height="3" rx=".5"/>
+
+        <!-- right buttons -->
+        <circle cx="16.5" cy="13" r=".8"/>
+        <circle cx="18.5" cy="14.5" r=".8"/>
+               </svg>
+</button>
+                <button class="nav-icon" title="File" aria-label="File">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <!-- File / document icon -->
+                        <path d="M6 2h7l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"></path>
+                        <path d="M13 2v6h6"></path>
+                    </svg>
+                </button>
+                <button class="nav-icon" title="Settings" aria-label="Settings">
+                    <!-- clearer gear/setting icon for usability -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+
+        <!-- outer gear -->
+        <circle cx="12" cy="12" r="3"></circle>
+
+        <path d="M19.14 12.94a7.43 7.43 0 0 0 .05-.94
+                 7.43 7.43 0 0 0-.05-.94l2.11-1.65a1 1 0 0 0
+                 .21-1.32l-2-3.46a1 1 0 0 0-1.28-.4l-2.49 1a7.28
+                 7.28 0 0 0-1.63-.94l-.38-2.65A1 1 0 0 0 13.24 2h-2.48a1
+                 1 0 0 0-1 .84l-.38 2.65a7.28 7.28 0 0 0-1.63.94l-2.49-1a1
+                 1 0 0 0-1.28.4l-2 3.46a1 1 0 0 0 .21 1.32l2.11 1.65a7.43
+                 7.43 0 0 0-.05.94c0 .32.02.63.05.94L2.34 14.59a1 1 0 0 0
+                -.21 1.32l2 3.46a1 1 0 0 0 1.28.4l2.49-1c.5.37 1.04.68
+                 1.63.94l.38 2.65a1 1 0 0 0 1 .84h2.48a1 1 0 0 0 1-.84l.38-2.65
+                 c.59-.26 1.13-.57 1.63-.94l2.49 1a1 1 0 0 0 1.28-.4l2-3.46a1
+                 1 0 0 0-.21-1.32z"/>
+    </svg>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <div class="main-content">
+            <!-- HEADER -->
+            <header class="header">
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <div class="header-spacer"></div>
+                
+                <div class="user-profile">
+                    <span class="username">Username</span>
+                    <div class="avatar">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </header>
+
+            <!-- CONTENT AREA -->
+            <div class="content-area">
+                <!-- PAGE TITLE -->
+                <h1 class="page-title">Recommendations</h1>
+
+                <!-- FEATURED SECTION -->
+                <section class="featured-section">
+                    <h2 class="section-title">Featured This Week</h2>
+                    <div class="featured-banner">
+                        <div class="featured-content">
+                            <h3 class="featured-title">Discover Your Next Favorite Game</h3>
+                            <p class="featured-description">Personalized recommendations based on your playstyle — handpicked action, strategy and adventure titles just for you.</p>
+                            <button class="featured-btn" id="explore-now">Explore Now</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GAMES GRID -->
+                <section class="games-section">
+                    <h2 class="section-title">Recommended For You</h2>
+                    <div class="games-grid">
+                        <!-- GAME CARD 1 -->
+                        <div class="game-card" data-game="Baldur's Gate 3">
+                            <div class="card-image-wrapper">
+                                <picture>
+                                    <source srcset="image/veck-io_16x9-cover.avif" type="image/avif">
+                                    <img src="assets/images/cover-baldurs-gate-3.svg" alt="Baldur's Gate 3 cover" class="card-image">
+                                </picture>
+                            </div>
+
+                            <div class="card-content">
+                                <div class="card-info">
+                                    <h3 class="game-title">Baldur's Gate 3</h3>
+                                    <p class="game-description">A narrative-rich, party-based RPG where your choices shape the unfolding story in a sprawling fantasy world.</p>
+
+                                    <div class="game-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">Genre:</span>
+                                            <span class="detail-value">Action RPG</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Platforms:</span>
+                                            <span class="detail-value">PC, Console</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Rating:</span>
+                                            <span class="detail-value">4.8</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-score">
+                                    <div class="match-score-display">
+                                        <div class="score-value">98%</div>
+                                        <div class="score-label">Match Score</div>
+                                    </div>
+                                    <button class="view-details-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- GAME CARD 2 -->
+                        <div class="game-card" data-game="Hades II">
+                            <div class="card-image-wrapper">
+                                <picture>
+                                    <source srcset="image/obby-1-jump-per-click_16x9-cover.avif" type="image/avif">
+                                    <img src="assets/images/cover-hades-ii.svg" alt="Hades II cover" class="card-image">
+                                </picture>
+                            </div>
+
+                            <div class="card-content">
+                                <div class="card-info">
+                                    <h3 class="game-title">Hades II</h3>
+                                    <p class="game-description">A fast-paced roguelike with fluid combat, memorable characters, and deep progression systems.</p>
+
+                                    <div class="game-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">Genre:</span>
+                                            <span class="detail-value">Action RPG</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Platforms:</span>
+                                            <span class="detail-value">PC, Console</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Rating:</span>
+                                            <span class="detail-value">4.8</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-score">
+                                    <div class="match-score-display">
+                                        <div class="score-value">98%</div>
+                                        <div class="score-label">Match Score</div>
+                                    </div>
+                                    <button class="view-details-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- GAME CARD 3 -->
+                        <div class="game-card" data-game="Forza Horizon 5">
+                            <div class="card-image-wrapper">
+                                <picture>
+                        
+                                    <img src="image/fordahorizon.jpg" alt="Forza Horizon 5 cover" class="card-image">
+                                </picture>
+                            </div>
+
+                            <div class="card-content">
+                                <div class="card-info">
+                                    <h3 class="game-title">Forza Horizon 5</h3>
+                                    <p class="game-description">An open-world racing celebration with stunning visuals, varied events, and limitless exploration.</p>
+
+                                    <div class="game-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">Genre:</span>
+                                            <span class="detail-value">Strategy RPG</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Platforms:</span>
+                                            <span class="detail-value">PC, Mobile</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Rating:</span>
+                                            <span class="detail-value">4.6</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-score">
+                                    <div class="match-score-display">
+                                        <div class="score-value">95%</div>
+                                        <div class="score-label">Match Score</div>
+                                    </div>
+                                    <button class="view-details-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- GAME CARD 4 -->
+                        <div class="game-card" data-game="Elden Ring">
+                            <div class="card-image-wrapper">
+                                <picture>
+                                   
+                                    
+                                    <img src="image/eldenring.png" alt="Elden Ring cover" class="card-image">
+                                </picture>
+                            </div>
+
+                            <div class="card-content">
+                                <div class="card-info">
+                                    <h3 class="game-title">Elden Ring</h3>
+                                    <p class="game-description">A vast action-RPG crafted by FromSoftware — a bleak yet breathtaking world filled with perilous challenges and triumphant discovery.</p>
+
+                                    <div class="game-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">Genre:</span>
+                                            <span class="detail-value">Action Adventure</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Platforms:</span>
+                                            <span class="detail-value">Console, PC</span>
+                                        </div>
+                                        <div class="detail-row">
+                                            <span class="detail-label">Rating:</span>
+                                            <span class="detail-value">4.7</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-score">
+                                    <div class="match-score-display">
+                                        <div class="score-value">92%</div>
+                                        <div class="score-label">Match Score</div>
+                                    </div>
+                                    <button class="view-details-btn">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TRENDING SECTION -->
+                <section class="trending-section">
+                    <h2 class="section-title">Trending Now</h2>
+                    <div class="trending-grid">
+                        <div class="trending-card">
+                            <div class="trending-image">
+                                <picture>
+                                    
+                                    <img src="image/quantumnexos.jpg" alt="Quantum Nexus" style="width:100%;height:100%;object-fit:cover;">
+                                </picture>
+                                <span class="trending-badge">🔥 Trending</span>
+                            </div>
+                            <h3 class="trending-title">Quantum Nexus</h3>
+                            <p class="trending-meta">15.2K Players Online</p>
+                        </div>
+                        <div class="trending-card">
+                            <div class="trending-image">
+                                <picture>
+
+                                    <img src="image/shadowrealm.jpg" alt="Shadow Realm" style="width:100%;height:100%;object-fit:cover;">
+                                </picture>
+                                <span class="trending-badge">🔥 Trending</span>
+                            </div>
+                            <h3 class="trending-title">Shadow Realm</h3>
+                            <p class="trending-meta">12.8K Players Online</p>
+                        </div>
+                        <div class="trending-card">
+                            <div class="trending-image">
+                                <picture>
+                                    
+                                    <img src="image/eternalconquest.png" alt="Eternal Conquest" style="width:100%;height:100%;object-fit:cover;">
+                                </picture>
+                                <span class="trending-badge">🔥 Trending</span>
+                            </div>
+                            <h3 class="trending-title">Eternal Conquest</h3>
+                            <p class="trending-meta">10.5K Players Online</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FOOTER -->
+                <footer class="footer">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h4 class="footer-title">Platform</h4>
+                            <ul class="footer-links">
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#games">Games</a></li>
+                                <li><a href="#library">Library</a></li>
+                                <li><a href="#community">Community</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-section">
+                            <h4 class="footer-title">Support</h4>
+                            <ul class="footer-links">
+                                <li><a href="#help">Help Center</a></li>
+                                <li><a href="#contact">Contact Us</a></li>
+                                <li><a href="#faq">FAQ</a></li>
+                                <li><a href="#status">Status</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-section">
+                            <h4 class="footer-title">Legal</h4>
+                            <ul class="footer-links">
+                                <li><a href="#privacy">Privacy Policy</a></li>
+                                <li><a href="#terms">Terms of Service</a></li>
+                                <li><a href="#cookies">Cookie Policy</a></li>
+                                <li><a href="#security">Security</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-section">
+                            <h4 class="footer-title">Follow Us</h4>
+                            <div class="social-links">
+                                <a href="#twitter" class="social-link" aria-label="Twitter">𝕏</a>
+                                <a href="#discord" class="social-link" aria-label="Discord">💬</a>
+                                <a href="#youtube" class="social-link" aria-label="YouTube">▶</a>
+                                <a href="#twitch" class="social-link" aria-label="Twitch">📺</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>&copy; 2026 GameHub. All rights reserved. | Crafted with passion for gamers worldwide.</p>
+                    </div>
+                </footer>
+                    <!-- SITE FOOTER -->
+                    <footer class="site-footer" role="contentinfo" aria-label="Site footer">
+                        <div class="site-footer__inner">
+                            <div class="site-footer__col">
+                                <div class="site-footer__brand">
+                                    <div class="logo-icon">🎮</div>
+                                    <div>
+                                        <div class="brand-name">GameHub</div>
+                                        <div class="brand-tag">Curated picks for passionate players</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="site-footer__col">
+                                <h4 class="site-footer__title">Navigate</h4>
+                                <ul class="site-footer__links">
+                                    <li><a href="#">Home</a></li>
+                                    <li><a href="#">Games</a></li>
+                                    <li><a href="#">Library</a></li>
+                                    <li><a href="#">Recommendations</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="site-footer__col">
+                                <h4 class="site-footer__title">Support</h4>
+                                <ul class="site-footer__links">
+                                    <li><a href="#">Help Center</a></li>
+                                    <li><a href="#">Contact</a></li>
+                                    <li><a href="#">Privacy</a></li>
+                                    <li><a href="#">Terms</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="site-footer__col">
+                                <h4 class="site-footer__title">Follow</h4>
+                                <div class="site-footer__social">
+                                    <a class="social-link" href="#" aria-label="X (Twitter)">𝕏</a>
+                                    <a class="social-link" href="#" aria-label="Discord">💬</a>
+                                    <a class="social-link" href="#" aria-label="YouTube">▶</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="site-footer__bottom">
+                            <div class="site-footer__legal">&copy; 2026 GameHub. All rights reserved.</div>
+                            <div class="site-footer__meta">Crafted with passion for gamers worldwide • <a href="#">Status</a></div>
+                        </div>
+                    </footer>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const sidebar = document.querySelector('.sidebar');
+        
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                sidebar.classList.toggle('mobile-open');
+            });
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.sidebar') && !e.target.closest('.menu-toggle')) {
+                sidebar.classList.remove('mobile-open');
+            }
+        });
+
+        // View Details button click handler: navigate to view page with game param
+        const viewDetailsButtons = document.querySelectorAll('.view-details-btn');
+        viewDetailsButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                const gameCard = button.closest('.game-card');
+                const gameTitle = gameCard ? (gameCard.dataset.game || gameCard.querySelector('.game-title').textContent) : '';
+                if (gameTitle) {
+                    window.location.href = `view.html?game=${encodeURIComponent(gameTitle)}`;
+                } else {
+                    // fallback behavior
+                    alert('Opening game details...');
+                }
+            });
+        });
+
+        // Featured button click handler: scroll to games grid
+        const featuredBtn = document.querySelector('.featured-btn');
+        if (featuredBtn) {
+            featuredBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const grid = document.querySelector('.games-grid');
+                if (grid) {
+                    grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                    alert('Explore featured games!');
+                }
+            });
+        }
+
+        // Navigation icon click handlers
+        const navIcons = document.querySelectorAll('.nav-icon');
+        navIcons.forEach((icon, index) => {
+            icon.addEventListener('click', () => {
+                const labels = ['Home', 'Games', 'File', 'Settings'];
+                console.log(`Navigating to: ${labels[index]}`);
+            });
+        });
+    </script>
+</body>
+</html>
